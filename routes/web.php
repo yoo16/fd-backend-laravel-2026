@@ -9,3 +9,7 @@ Route::get('/', function () {
 Route::get('/about', function () {
     return "このページについて";
 });
+
+Route::get('/admin/recipes', function () {
+    return "管理者用レシピページ";
+});
